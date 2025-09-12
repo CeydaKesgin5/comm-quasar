@@ -1,21 +1,17 @@
-﻿# comm-quasar
-
-
-npm install -g @quasar/cli
-
-npm init quasar
-
-npx create-quasar
-
 # comm-quasar
 
 
-
+```bash
 npm install -g @quasar/cli
+```
 
+```bash
 npm init quasar
+```
 
+```bash
 npx create-quasar
+```
 
 ```bash
 √ What would you like to build? » **App with Quasar CLI, let's go!**
@@ -38,25 +34,16 @@ Quasar • SUCCESS • The project has been scaffolded
 VITE_API_BASE=http://127.0.0.1:8000
 
 çalıştır
+
+```bash
 quasar dev
+```
 
 @community_laravel bu laravel projesini incele ve öğren
 
 
 
 
-
-Quasar • SUCCESS • The project has been scaffolded
-
-√ Install project dependencies? (recommended) » **Yes, use npm**
-
-.env dosyası oluştur ve apiyi tanımla.
-VITE_API_BASE=http://127.0.0.1:8000
-
-çalıştır
-quasar dev
-
-@community_laravel bu laravel projesini incele ve öğren
 
 
 
