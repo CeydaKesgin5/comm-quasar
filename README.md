@@ -9,8 +9,6 @@ npx create-quasar
 
 # comm-quasar
 
-```bash
-quasar create task_manager_quasar
 
 
 npm install -g @quasar/cli
@@ -18,9 +16,8 @@ npm install -g @quasar/cli
 npm init quasar
 
 npx create-quasar
-´´´bash
 
-
+```bash
 √ What would you like to build? » **App with Quasar CLI, let's go!**
 √ Project folder: ... **task_manager_quasar**
 √ Pick script type: » **Javascript** 
@@ -36,7 +33,7 @@ npx create-quasar
 Quasar • SUCCESS • The project has been scaffolded
 
 √ Install project dependencies? (recommended) » **Yes, use npm**
-´´´
+```
 .env dosyası oluştur ve apiyi tanımla.
 VITE_API_BASE=http://127.0.0.1:8000
 
@@ -60,6 +57,7 @@ VITE_API_BASE=http://127.0.0.1:8000
 quasar dev
 
 @community_laravel bu laravel projesini incele ve öğren
+
 
 
 
