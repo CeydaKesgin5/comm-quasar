@@ -9,6 +9,9 @@ npx create-quasar
 
 # comm-quasar
 
+```bash
+quasar create task_manager_quasar
+
 
 npm install -g @quasar/cli
 
@@ -57,6 +60,7 @@ VITE_API_BASE=http://127.0.0.1:8000
 quasar dev
 
 @community_laravel bu laravel projesini incele ve öğren
+
 
 
 
